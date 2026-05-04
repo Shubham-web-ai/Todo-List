@@ -26,4 +26,3 @@ It allows users to add, delete, and manage daily tasks efficiently.
 - Enter a task in the input field  
 - Click "Add" button  
 - Delete it
-- 
